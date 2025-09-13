@@ -1,0 +1,43 @@
+
+a {
+    background: white;
+    text-decoration: solid none;
+    color: black;
+    border: 2px  solid rgba(22, 22, 22, 0.521);
+    box-shadow: 1px 3px black; 
+    border-radius: 5px;
+    margin: 3% 1% 0% 0%;
+    
+}
+h1{
+     color: white; /* Cor do texto */
+      -webkit-text-stroke: 2px black; /* Contorno preto */
+      font-weight: bold;
+      font-family: Arial, sans-serif;
+
+    text-align: center;
+}
+h2 {
+    background: #bbbaba;
+    width: 100%;
+    text-align: center;
+    border:2px solid black;
+}
+.emcampo{
+    display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+.voltar{
+    text-align: end;
+}
+body {
+    background-color: #dd0000
+    
+}
+td {
+    font-weight: bold;
+    border:  1px solid black; 
+    padding:5px;
+    background-color: white
+}
